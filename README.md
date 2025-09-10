@@ -33,6 +33,7 @@ description AS descripsi: Sama seperti di atas, bagian ini memilih kolom descrip
 FROM film: Bagian ini menentukan bahwa kueri akan mengambil data dari tabel bernama film.
 
 2. ALIAS tanpa AS
+
 SELECT 
    name genre_id, 
    last_update pembaruan_terakhir
@@ -48,6 +49,7 @@ FROM category: Bagian ini menentukan bahwa kueri akan mengambil data dari tabel 
 Mengapa Menggunakan 
 
 3. ALIAS DENGAN ""
+
 SELECT 
      city "kota",
      last_update "pembaruan terakhir"
